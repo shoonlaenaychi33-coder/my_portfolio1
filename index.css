@@ -1,0 +1,90 @@
+body {
+    background: #eaeaea;
+    font-family: Arial, sans-serif;
+  }
+  
+  .cv {
+    width: 800px;
+    margin: 40px auto;
+    display: flex;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  
+  /* LEFT SIDE */
+  .left {
+    width: 30%;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .left img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  
+  .left h2 {
+    margin: 10px 0 5px;
+  }
+  
+  .title {
+    font-size: 14px;
+    color: #ccc;
+  }
+  
+  .left .section {
+    margin-top: 25px;
+    text-align: left;
+  }
+  
+  .left h3 {
+    border-bottom: 1px solid #555;
+    padding-bottom: 5px;
+  }
+  
+  .left ul {
+    padding-left: 18px;
+  }
+  
+  /* RIGHT SIDE */
+  .right {
+    width: 70%;
+    padding: 30px;
+  }
+  
+  .right .section {
+    margin-bottom: 25px;
+  }
+  
+  .right h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 5px;
+  }
+  
+  .right p, .right li {
+    color: #333;
+    font-size: 14px;
+  }
+  .download-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+    background: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  
+  .download-btn:hover {
+    background: #16a085;
+  }
+  
+  
